@@ -1,0 +1,21 @@
+.formulario {
+    text-align: center;
+    margin: 30px auto;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .formulario h1 {
+    margin-bottom: 20px;
+    color: #1a1a2e;
+  }
+  
+  .formulario input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 2px solid #e94560;
+    font-size: 15px;
+    outline: none;
+    width: 280px;
+  }

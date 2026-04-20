@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { TarjetaComponent } from './tarjeta/tarjeta';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [TarjetaComponent, FormsModule],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('mi-app');
+  nombre: string = '';
+  edad: number = 0;
 }
